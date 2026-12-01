@@ -124,6 +124,34 @@ window.PROJECTS = [
   },
   {
     number: '05',
+    title: 'JurisCards Arena',
+    kind: 'Philippine Law Card Game',
+    status: 'Live',
+    featured: false,
+    summary: 'A browser card game that teaches Philippine law. Real Republic Acts are your Hero Cards and legal problems are the monsters. You read the facts of a case, pick a party of five laws, and play the right law for each element of the case before your Juris Power runs out.',
+    note: 'Live and playable. Built as the third site on the shared L-Lawliet API for CS Elective 1: Cloud Computing. It is an educational game, not legal advice.',
+    problem: 'Students reading Philippine laws mostly memorize them and rarely practise applying them to a real situation. Flashcards help with recall, but they do not ask which law covers a situation, and why.',
+    solution: 'A turn-based game where every case is a short incident with hidden facts and legal elements to prove. Playing the correct law proves an element and damages the threat. Playing the wrong one gets Objection sustained and costs Juris Power. There are 13 hand-written cases in 3 tiers, and each element cites the section of law that proves it. Players also get 5 action cards and two party synergies. Card stats come from the law data: power from its minimum fine and impact rating, defense from its length. Ranks go from Law Student to Justice, with a leaderboard, trial history and an admin page showing the win rate of each case.',
+    role: 'Full stack, school project: game design, game engine, front end, API endpoints and database tables on L-Lawliet, tests and deployment',
+    rows: [
+      { label: 'Connected to L-Lawliet', text: 'The game has no database of its own. It reads laws and saves results through the L-Lawliet API, so one account works across L-Lawliet, JurisCards and the Arena. A law added on L-Lawliet becomes a new Hero Card on the next page load.' },
+      { label: 'Security', text: 'The API, not the page, enforces the guest limits (10 laws, Tier 1 cases only). Row-level security in the database means a player can only add or clear their own results. Strict security headers, a Content-Security-Policy, and all text escaped before it goes on the page. 11 automated tests cover the game rules, including a winning playthrough of every case.' }
+    ],
+    stack: ['HTML', 'CSS', 'JavaScript', 'React', 'TypeScript', 'Vite', 'Tailwind CSS', 'GSAP', 'Python', 'FastAPI', 'PostgreSQL', 'Neon', 'JWT', 'Vercel'],
+    images: [
+      { src: 'assets/projects/arena-1.webp', alt: 'JurisCards Arena landing page: Win the case with the right law, with play free and play Tier 1 as a guest buttons' },
+      { src: 'assets/projects/arena-2.webp', alt: 'JurisCards Arena: Republic Acts are your heroes and legal problems are the monsters, with a fan of law cards and four feature boxes' },
+      { src: 'assets/projects/arena-3.webp', alt: 'JurisCards Arena case screen: The Bureaucratic Delay, with threat HP, essential elements to prove and a party of five hero statutes' },
+      { src: 'assets/projects/arena-4.webp', alt: 'JurisCards Arena during a case, with Juris Power, the court record, a party synergy and invoke and inspect buttons on each statute card' }
+    ],
+    links: [
+      { label: 'Live site', url: 'https://just-give-up-atp.vercel.app' },
+      { label: 'API docs', url: 'https://l-lawliet-three.vercel.app/docs' },
+      { label: 'GitHub', url: 'https://github.com/zleww/JustGiveupATP' }
+    ]
+  },
+  {
+    number: '06',
     title: 'ReserBa',
     kind: 'HOA Amenity Booking',
     status: 'In progress',
