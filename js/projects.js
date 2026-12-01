@@ -45,7 +45,7 @@ window.PROJECTS = [
     status: 'Live prototype',
     featured: true,
     summary: 'Customers book online, and the owner, front desk and barbers run the day from one app. Built for a barbershop with more than one branch.',
-    note: 'Both apps are deployed and working. As far as I know, no real customers or shop staff use it yet. Screenshots show test data.',
+    note: 'Both apps are deployed and working. No real customers or shop staff use it yet. Screenshots show test data.',
     problem: 'Shops that run bookings, walk-ins, sales, stock and attendance on paper or chat apps end up with double bookings and no clear picture of the day.',
     solution: 'Customers pick a branch, service, barber and time, send a request, and the shop confirms it. They can ask to move or cancel a booking, rate a cut afterwards, browse products with stock status, and sign in with email or username. The desk and barbers get a queue with check-in, a sale dialog (cash, GCash, Maya, tips), walk-ins, and a blind cash count when closing the day. The owner gets a dashboard with sales, a calendar and insights, branch stats, staff accounts, product inventory, attendance and CSV exports.',
     role: 'Full stack, solo project: design, front end, back end, database, testing, deployment and documentation',
