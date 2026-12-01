@@ -40,16 +40,33 @@ window.PROJECTS = [
   },
   {
     number: '02',
-    title: 'ReserBa',
-    kind: 'HOA Amenity Booking',
-    status: 'In progress',
+    title: 'Trimmed',
+    kind: 'Barbershop Booking & Management System',
+    status: 'Live prototype',
     featured: true,
-    summary: 'An amenity booking system for a homeowners association, with conflict detection so the same amenity cannot be booked twice for the same time.',
-    role: 'Full stack, group project (Software Engineering 2)',
-    stack: ['HTML', 'CSS', 'React'],
-    images: [],
-    imageAlt: '',
-    links: []
+    summary: 'Customers book online, and the owner, front desk and barbers run the day from one app. Built for a barbershop with more than one branch.',
+    note: 'Both apps are deployed and working. As far as I know, no real customers or shop staff use it yet. Screenshots show test data.',
+    problem: 'Shops that run bookings, walk-ins, sales, stock and attendance on paper or chat apps end up with double bookings and no clear picture of the day.',
+    solution: 'Customers pick a branch, service, barber and time, send a request, and the shop confirms it. They can ask to move or cancel a booking, rate a cut afterwards, browse products with stock status, and sign in with email or username. The desk and barbers get a queue with check-in, a sale dialog (cash, GCash, Maya, tips), walk-ins, and a blind cash count when closing the day. The owner gets a dashboard with sales, a calendar and insights, branch stats, staff accounts, product inventory, attendance and CSV exports.',
+    role: 'Full stack, solo project: design, front end, back end, database, testing, deployment and documentation',
+    rows: [
+      { label: 'Two apps, one database', text: 'A booking site for customers and a staff app for the owner, front desk and barbers, both on the same Supabase database. Four roles: owner, desk, barber and customer. Anyone on staff can turn on two-step sign-in.' },
+      { label: 'Under the hood', text: '18 SQL migrations and 171 automated tests (Vitest with PGlite) for the database rules. The plan and notes are in docs/plan.md in the main repo.' }
+    ],
+    stack: ['React', 'TypeScript', 'Vite', 'Tailwind CSS', 'Supabase', 'PostgreSQL', 'GSAP', 'Vitest', 'Vercel', 'GitHub'],
+    images: [
+      { src: 'assets/projects/trimmed-1.webp', alt: 'Trimmed landing page: your barbershop, from the first booking to the final count, with the booking and staff apps on a phone, laptop and tablet' },
+      { src: 'assets/projects/trimmed-2.webp', alt: 'Trimmed how it works: one booking from start to finish, with the barber bookings screen on a phone' },
+      { src: 'assets/projects/trimmed-3.webp', alt: 'Trimmed owner dashboard with sales today, a seven-day sales chart and recent sales (test data)' },
+      { src: 'assets/projects/trimmed-4.webp', alt: 'Trimmed owner dashboard with sales by barber, top services, an appointments calendar and quick insights (test data)' }
+    ],
+    links: [
+      { label: 'Booking site', url: 'https://trimmed-ten.vercel.app' },
+      { label: 'Staff app', url: 'https://trimmed-staff.vercel.app' },
+      { label: 'GitHub', url: 'https://github.com/zleww/Trimmed' },
+      { label: 'GitHub (staff app)', url: 'https://github.com/zleww/Trimmed-staff' },
+      { label: 'GitHub (landing page)', url: 'https://github.com/zleww/Trimmed-landing' }
+    ]
   },
   {
     number: '03',
@@ -104,6 +121,19 @@ window.PROJECTS = [
       { label: 'Live site', url: 'https://juris-card.vercel.app' },
       { label: 'GitHub', url: 'https://github.com/zleww/JurisCard' }
     ]
+  },
+  {
+    number: '05',
+    title: 'ReserBa',
+    kind: 'HOA Amenity Booking',
+    status: 'In progress',
+    featured: true,
+    summary: 'An amenity booking system for a homeowners association, with conflict detection so the same amenity cannot be booked twice for the same time.',
+    role: 'Full stack, group project (Software Engineering 2)',
+    stack: ['HTML', 'CSS', 'React'],
+    images: [],
+    imageAlt: '',
+    links: []
   }
 
   // TODO: add the others
