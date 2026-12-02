@@ -153,15 +153,30 @@ window.PROJECTS = [
   {
     number: '06',
     title: 'ReserBa',
-    kind: 'HOA Amenity Booking',
-    status: 'In progress',
+    kind: 'Amenity Booking & Schedule Conflict Detection System',
+    status: 'Live',
     featured: true,
-    summary: 'An amenity booking system for a homeowners association, with conflict detection so the same amenity cannot be booked twice for the same time.',
-    role: 'Full stack, group project (Software Engineering 2)',
-    stack: ['HTML', 'CSS', 'React'],
-    images: [],
-    imageAlt: '',
-    links: []
+    summary: 'A web app for subdivision homeowners associations. Residents check amenity availability and request reservations, and HOA administrators review requests, record payments and keep the schedule free of overlaps. It supports the HOA\'s current process and does not replace it.',
+    note: 'Group project for Software Engineering. Screenshots show demo data.',
+    problem: 'A notebook cannot tell that two people want the same Saturday, and a group chat cannot show who approved what.',
+    solution: 'ReserBa checks every request against every other one and writes down every decision. Residents sign up, upload proof of residency for an admin to verify, then get a calendar, a booking form with equipment, reservation tracking, a printable slip and a fund page. Admins get a dashboard, a requests queue, walk-in encoding, resident, amenity and equipment management, an expense ledger, reports exported to PDF and Excel, and an audit log. Guards get a page to check reference numbers and handle check-in and check-out.',
+    role: 'Full stack, group project: front end, back end and database',
+    rows: [
+      { label: 'The team', text: 'Four people. Jenny Joy F. Latagan is the project leader and main developer, Ezekiel V. Dellosa is a developer, and Padme Gwyneth P. Bonus and Carl Laurence M. Alcedo did the design and documentation.' },
+      { label: 'Booking rules in the database', text: 'The database itself enforces no overlapping reservations, buffer time, blocked dates, operating hours and equipment quantity, so no page can get around them. It comes with the Clubhouse, Basketball Court and Swimming Pool as sample amenities.' },
+      { label: 'Under the hood', text: '21 SQL migrations and SQL database tests. Pages run in the Singapore region, next to the database.' }
+    ],
+    stack: ['TypeScript', 'Next.js', 'React', 'Tailwind CSS', 'Supabase', 'PostgreSQL', 'FullCalendar', 'jsPDF', 'ExcelJS', 'Motion', 'Vercel', 'ESLint'],
+    images: [
+      { src: 'assets/projects/reserba-1.webp', alt: 'ReserBa landing page: Reserve the clubhouse without the back-and-forth, with a Try a time panel showing a clubhouse day with approved, waiting and blocked hours' },
+      { src: 'assets/projects/reserba-2.webp', alt: 'ReserBa how it works: check the calendar, send a request with the fee and deposit worked out, and show your reference number slip' },
+      { src: 'assets/projects/reserba-3.webp', alt: 'ReserBa resident home with the next reservation, a reference number and upcoming bookings (demo data)' },
+      { src: 'assets/projects/reserba-4.webp', alt: 'ReserBa HOA administrator dashboard with requests to decide, the guard on duty and reservations approved for today (demo data)' }
+    ],
+    links: [
+      { label: 'Live site', url: 'https://reserba-booking.vercel.app' },
+      { label: 'GitHub', url: 'https://github.com/jnk-nini/ReserBa' }
+    ]
   }
 
   // TODO: add the others
