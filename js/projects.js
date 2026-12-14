@@ -203,6 +203,34 @@ window.PROJECTS = [
     links: [
       { label: 'Live site', url: 'https://rnt-fitness-demo.onrender.com' }
     ]
+  },
+  {
+    number: '08',
+    title: 'CDCare',
+    kind: 'Healthcare Worker Recruitment & Credential Verification Platform',
+    status: 'Live prototype',
+    featured: false,
+    summary: 'A platform for Filipino nurses, caregivers and students heading abroad. Workers sign up, fill in their profile and passport details, and upload their credentials for a destination country. An ops team reviews each document and approves or rejects it, and employers looking for staff are the third side.',
+    note: 'Deployed and working, but no real users yet. Every account is demo data, and screenshots show it.',
+    problem: 'Checking a worker\'s documents for a job abroad usually means scattered files and a lot of back and forth. Passports and licences get passed around with no access control and no record of who saw them or why something was rejected.',
+    solution: 'Workers get a private vault with versioned uploads, checked against the list of documents their destination asks for, and a consent step before any of their data is used. The ops console has intake and credential queues, reviewer assignment, and approve or reject with the reason the worker sees kept apart from internal notes. After a rejection a worker can ask for reconsideration. An admin area covers staff, file-access grants and reconsiderations.',
+    role: 'Solo project: product scope, product and legal decisions, reviewing every change, and deployment on Vercel and Supabase',
+    rows: [
+      { label: 'Requirements as data', text: 'The document list is stored in the database, one set per profession and country: 18 sets (3 professions across 6 countries). Four portals: worker, employer, ops reviewer and ops admin.' },
+      { label: 'Security and privacy', text: 'A role check on every API call, row-level security, short-lived signed file links and an audit log of every file opened. A virus-scan hook is in the code but switched off for the demo. Password reset by email. The privacy notice, Terms and retention rules are drafts.' },
+      { label: 'Under the hood', text: '26 database tables across 15 migrations, 22 pages and 38 API routes. 176 unit tests, plus integration tests and database tests (pgTAP). API contracts are written as markdown files in the docs folder, so there are no Swagger docs.' }
+    ],
+    stack: ['TypeScript', 'SQL', 'Next.js', 'React', 'Tailwind CSS', 'Supabase', 'PostgreSQL', 'Zod', 'GSAP', 'Vitest', 'pgTAP', 'ESLint', 'Vercel'],
+    images: [
+      { src: 'assets/projects/cdcare-1.webp', alt: 'CDCare landing page: get your documents checked once and work abroad with confidence, next to an example vault for a nurse going to Germany with all four documents checked' },
+      { src: 'assets/projects/cdcare-2.webp', alt: 'CDCare worker dashboard with 1 of 4 required documents verified, the passport needing a new file, and a checklist of documents for Germany (demo data)' },
+      { src: 'assets/projects/cdcare-3.webp', alt: 'CDCare upload step: required documents for Germany with checked, needs a new file, under review and missing statuses (demo data)' },
+      { src: 'assets/projects/cdcare-4.webp', alt: 'CDCare ops review of one applicant: a passport with a resubmission requested, the decision history and the list of documents (demo data)' }
+    ],
+    links: [
+      { label: 'Live site', url: 'https://cd-care-ten.vercel.app' },
+      { label: 'GitHub', url: 'https://github.com/zleww/CD-Care' }
+    ]
   }
 
   // TODO: add the others
