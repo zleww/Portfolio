@@ -231,6 +231,34 @@ window.PROJECTS = [
       { label: 'Live site', url: 'https://cd-care-ten.vercel.app' },
       { label: 'GitHub', url: 'https://github.com/zleww/CD-Care' }
     ]
+  },
+  {
+    number: '09',
+    title: 'Printly',
+    kind: 'Print Shop Ordering & Print Queue System',
+    status: 'Live prototype',
+    featured: false,
+    summary: 'A web app for small print shops. Customers upload PDFs, photos or artwork from their phone, the server prices the order and builds the print PDF, and staff approve it. A print agent on the shop PC then sends it to the printer, and the owner manages prices, staff and printers.',
+    note: 'Deployed and working, but no real shop uses it yet, and I have not confirmed an order printing on a shop printer. Screenshots show demo data.',
+    problem: 'Small print shops take orders and files over chat and check everything by hand.',
+    solution: 'Customers order documents, photo sheets, T-shirts, mugs, business cards and ID photos, and see a preview of the exact print PDF. The server sets every price and checks every file, so a phone cannot change a price. Staff approve or reject orders, and a customer can send new files for a rejected one. Approved jobs go to a print queue, and a Windows print agent sends the PDF to the printer through SumatraPDF. Staff confirm that the paper came out. Jobs are routed to agents by service and paper size. The owner gets a dashboard with a line chart, prices, team and printer management. Pickup and payment are marked by hand.',
+    role: 'Full stack project: design, database, front end, back end, security, tests and deployment',
+    rows: [
+      { label: 'Many shops, one system', text: 'Each shop is its own tenant, and row-level security in the database keeps one shop\'s data away from another. Four roles: guest, customer, staff and owner. Checkout and approval ignore a double tap, so nothing prints twice.' },
+      { label: 'Under the hood', text: '13 database tables and 18 SQL migrations. 63 unit tests, 12 Python tests for the agent, 191 end-to-end tests and 128 SQL checks. The code is in a private repository.' }
+    ],
+    stack: ['TypeScript', 'SQL', 'Python', 'React', 'Vite', 'Tailwind CSS', 'Supabase', 'PostgreSQL', 'pdf-lib', 'Zod', 'GSAP', 'Vitest', 'Playwright', 'pytest', 'Vercel'],
+    images: [
+      { src: 'assets/projects/printly-1.webp', alt: 'Printly customer home page: your ideas, printed to life, with order now and explore services buttons and cards for documents, T-shirts, ID photos and mugs' },
+      { src: 'assets/projects/printly-2.webp', alt: 'Printly owner dashboard with total orders, verified revenue, orders in production, a seven-day orders chart and recent orders (demo data)' },
+      { src: 'assets/projects/printly-3.webp', alt: 'Printly production page listing approved orders with It printed and It did not print buttons (demo data)' },
+      { src: 'assets/projects/printly-4.webp', alt: 'Printly staff dashboard with total orders, pending review, in production and ready for pickup, and a list of recent orders (demo data)' }
+    ],
+    links: [
+      { label: 'Live site', url: 'https://cm-press.vercel.app' },
+      { label: 'Staff and owner console', url: 'https://cm-press-console.vercel.app' },
+      { label: 'Marketing page', url: 'https://printshop-landing.vercel.app' }
+    ]
   }
 
   // TODO: add the others
