@@ -177,6 +177,32 @@ window.PROJECTS = [
       { label: 'Live site', url: 'https://reserba-booking.vercel.app' },
       { label: 'GitHub', url: 'https://github.com/jnk-nini/ReserBa' }
     ]
+  },
+  {
+    number: '07',
+    title: 'RNT Fitness',
+    kind: 'Gym & Coaching Management App',
+    status: 'Live prototype',
+    featured: false,
+    summary: 'A web app where a visitor applies to join a gym, the owner approves them, and members then log workouts, food and weekly check-ins. Coaches review their clients and message them, and the owner runs marketing and reports.',
+    note: 'Proof of concept on a free host, so the first load can be slow. Nobody real uses it yet, all the data is made up, and billing is sandbox only. Screenshots show demo data.',
+    problem: 'Joining a gym, training, nutrition, coach messages and owner admin usually live in separate tools.',
+    solution: 'One app with three signed-in roles (member, coach, owner) plus guest. A guest applies, the owner approves or rejects, and the member is activated. Members log workouts with sets, send a weekly check-in with an optional photo, keep a food diary, take courses, use an opt-in community feed and chat one-to-one with their coach. Coaches get a client list, check-in review and replies, tasks, program templates, and broadcasts that preview who will receive them. The owner gets marketing campaigns, promo codes, automations, finance, staff roles and reports.',
+    role: 'Full stack, solo project: front end, back end, database, security, tests and deployment',
+    rows: [
+      { label: 'Security and privacy', text: 'Role-based access, authenticator-app two-step sign-in with recovery codes, sign out of all devices, data export and a deletion request. Members choose whether their coach can see their food diary.' },
+      { label: 'Under the hood', text: '164 unit tests and 5 end-to-end tests, 19 database migrations, and CI that runs type checks, tests, the build and the end-to-end tests. The code is in a private repository.' }
+    ],
+    stack: ['TypeScript', 'React', 'Next.js', 'SQLite', 'GSAP', 'Vitest', 'Playwright', 'GitHub Actions', 'Render'],
+    images: [
+      { src: 'assets/projects/rntfitness-1.webp', alt: 'RNTFitness landing page: coaching that makes progress clear, with apply for coaching and demo sign-in buttons next to a sample phone screen' },
+      { src: 'assets/projects/rntfitness-2.webp', alt: 'RNTFitness owner home with active members, applications waiting and check-ins this week (demo data)' },
+      { src: 'assets/projects/rntfitness-3.webp', alt: 'RNTFitness owner reports with counts across the business and a check-ins per week chart (demo data)' },
+      { src: 'assets/projects/rntfitness-4.webp', alt: 'RNTFitness member nutrition page with daily totals, a log food form and a switch to share with the coach (demo data)' }
+    ],
+    links: [
+      { label: 'Live site', url: 'https://rnt-fitness-demo.onrender.com' }
+    ]
   }
 
   // TODO: add the others
